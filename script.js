@@ -1,6 +1,6 @@
 const P=location.pathname.split('/').pop()||'index.html';
 const L=[['index.html','Home'],['about.html','About'],['contact.html','Contact']];
-document.body.insertAdjacentHTML('afterbegin',`<header><div class="w"><a class="logo" href="index.html"><i></i>Hamza Aziz</a><nav>${L.map(l=>`<a href="${l[0]}" class="${P==l[0]?'on':''}">${l[1]}</a>`).join('')}<a class="btn" href="contact.html">Hire me</a></nav></div></header>`);
+document.body.insertAdjacentHTML('afterbegin',`<header><div class="w"><a class="logo" href="index.html"><img src="hamza.jpg" alt="Hamza Aziz logo" width="38" height="38">Hamza Aziz</a><nav>${L.map(l=>`<a href="${l[0]}" class="${P==l[0]?'on':''}">${l[1]}</a>`).join('')}<a class="btn" href="contact.html">Hire me</a></nav></div></header>`);
 document.body.insertAdjacentHTML('beforeend',`<footer><div class="w"><span>© ${new Date().getFullYear()} Hamza Aziz · SEO &amp; Web Designer</span><span><a href="https://wa.me/923135535656">WhatsApp</a> · <a href="mailto:hamza.aziz.chk@gmail.com">Email</a> · <a href="https://www.facebook.com/search/top?q=Hamza%20Aziz" target="_blank" rel="noopener">Facebook</a></span></div></footer>`);
 const fine=matchMedia('(pointer:fine)').matches;
 if(fine)document.querySelectorAll('.tilt').forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-4px)`};c.onmouseleave=()=>c.style.transform=''});
